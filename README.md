@@ -30,7 +30,7 @@ https://github.com/corpus96/modchat
 
 - ## X Lyric bot (deprecated)
   *A personal project to post lyrics of my favorite band in X/Twitter 🎶
-  (Deprecating due to recent changes in X API)*
+  (Deprecating due to recent changes in X API prices)*
 https://github.com/corpus96/pbotv2
 
   **Technologies used**: Python, X API
